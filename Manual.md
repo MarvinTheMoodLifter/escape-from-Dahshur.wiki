@@ -69,3 +69,16 @@ ___
 ## ☕ Execution environment and Java version constraints
 
 The project has been developed and tested on Windows and Linux. It is compatible with Java 21 and later versions. It is recommended to use an updated version of Java to ensure the proper functioning of the game.
+
+## 📚 Libraries and dependencies
+
+The project makes extensive use of Java's native functionalities; however, some external libraries have been used to simplify certain operations. To learn more about these libraries, please refer to the following links:
+- [Maven](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
+- [JUnit5](https://junit.org/junit5/docs/current/user-guide/)
+- [Gson](https://www.baeldung.com/java-gson)
+
+---
+## Credits
+| Chellin Davide | Ferro Simone | Lupu Roberto | Perin Marco |
+| -------------- | ------------ | ----------- | ------ |
+| [Saffottiglia](https://github.com/Saffottiglia) | [acquanaturaleminerale](https://github.com/acquanaturaleminerale) | [RobertoLupuC](https://github.com/RobertoLupuC) | [MarvinTheMoodLifter](https://github.com/MarvinTheMoodLifter) |
