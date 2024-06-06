@@ -25,3 +25,7 @@ To start the game, run the following command:
 ```bash
 java -jar target/escape-from-dahshur-0.8.jar
 ```
+
+## 🎮 How to play
+
+### Controls
