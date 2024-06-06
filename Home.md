@@ -37,7 +37,7 @@ Your main objective is to find a way to escape the pyramid that you're stuck in 
 
 Depending on your total score your hero goes through a different ending, your main goal is not only to find a way to escape but also get ***as much score as possible.***
 
-### Life points
+### Health points
 If your health reaches zero or if an interaction kills you, you lose. Beware **you cannot heal** so keep an eye on your health.
 
 ### Other game mechanics
