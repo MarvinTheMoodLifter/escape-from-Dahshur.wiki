@@ -78,7 +78,7 @@ The project makes extensive use of Java's native functionalities; however, some 
 - [Gson](https://www.baeldung.com/java-gson)
 
 ---
-## Credits
+## Team
 | Chellin Davide | Ferro Simone | Lupu Roberto | Perin Marco |
 | -------------- | ------------ | ----------- | ------ |
 | [Saffottiglia](https://github.com/Saffottiglia) | [acquanaturaleminerale](https://github.com/acquanaturaleminerale) | [RobertoLupuC](https://github.com/RobertoLupuC) | [MarvinTheMoodLifter](https://github.com/MarvinTheMoodLifter) |
