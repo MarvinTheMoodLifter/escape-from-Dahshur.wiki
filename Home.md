@@ -8,7 +8,7 @@ Ensure you have Java installed on you system. The project has been written and t
 
 This project also needs maven to be installed on your system.
 
-### 🧱 Build instructions
+### Build instructions
 To install the game on your machine, follow these steps:
 
 ```bash
