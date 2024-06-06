@@ -1,4 +1,4 @@
-# 🐫 User Manual
+# 📒 User Manual
 
 Escape from Dahshur is an exciting text-based adventure game written in Java.
 
