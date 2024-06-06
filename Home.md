@@ -1,8 +1,10 @@
-# 📒 User Manual
+# 🐫 Escape from Dahshur
 
 Escape from Dahshur is an exciting text-based adventure game written in Java.
 
 Immerse yourself in the enigmatic depths of an Egyptian pyramid as you embark on a quest for the treasure of the lost pyramid of Dahshur. But beware, the path is perillous, each room is unique and hides secrets, artefacts, and deadly traps!
+
+# 📒 User Manual
 
 ## 🛠️ Installation
 Ensure you have Java installed on you system. The project has been written and tested with Java 21.
