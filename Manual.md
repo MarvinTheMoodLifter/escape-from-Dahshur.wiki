@@ -65,7 +65,6 @@ Make sure your terminal can show utf8 characters.
 
 *Some interactions are room/action dependant and will be displayed as available upon meeting the requirements.*
 
-___
 ## ☕ Execution environment and Java version constraints
 
 The project has been developed and tested on Windows and Linux. It is compatible with [Java 21](https://www.oracle.com/java/technologies/downloads/) and later versions. It is recommended to use an updated version of Java to ensure the game will function properly.
@@ -77,7 +76,6 @@ The project makes extensive use of Java's native functionalities; however, some 
 - [JUnit5](https://junit.org/junit5/docs/current/user-guide/)
 - [Gson](https://www.baeldung.com/java-gson)
 
----
 ## 🚀 Team
 | Chellin Davide | Ferro Simone | Lupu Roberto | Perin Marco |
 | -------------- | ------------ | ----------- | ------ |
