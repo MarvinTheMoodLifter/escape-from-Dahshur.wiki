@@ -1,12 +1,12 @@
 # 📑 Design
 
 ## Domain Model
-![Domain Model](https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/blob/Marco/plantuml/Domain%20Model.png)
+![Domain Model](https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/blob/main/plantuml/Domain%20Model.png)
 
 ## Design Class Model
-![Design Class Model](https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/blob/Marco/plantuml/Design%20Class%20Model.png)
+![Design Class Model](https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/blob/main/plantuml/Design%20Class%20Model.png)
 
 ## System Sequence Diagram
-![System Sequence Diagram](https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/blob/Marco/plantuml/System%20Sequence%20Diagram.png)
+![System Sequence Diagram](https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/blob/main/plantuml/System%20Sequence%20Diagram.png)
 
 ### Internal Sequence Diagrams
