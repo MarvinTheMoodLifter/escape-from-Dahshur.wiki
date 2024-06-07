@@ -4,7 +4,7 @@ You can find all test results from JUnit in the repository.
 
 Here are the links:
 
-## 📜 Entity
+## 📋📜 Entity
 \-------------------------------------------------------------------------------
 
 Test set: escape_from_dahshur.main.EntityTest
