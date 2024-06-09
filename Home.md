@@ -82,11 +82,6 @@ The project makes extensive use of Java's native functionalities; however, some 
 - [JUnit5](https://junit.org/junit5/docs/current/user-guide/)
 - [Gson](https://www.baeldung.com/java-gson)
 
-## 🚀 Team
-| Chellin Davide | Ferro Simone | Lupu Roberto | Perin Marco |
-| -------------- | ------------ | ----------- | ------ |
-| [Saffottiglia](https://github.com/Saffottiglia) | [acquanaturaleminerale](https://github.com/acquanaturaleminerale) | [RobertoLupuC](https://github.com/RobertoLupuC) | [MarvinTheMoodLifter](https://github.com/MarvinTheMoodLifter) |
-
 ---
 
 ## 📖 Game Classes
@@ -162,4 +157,10 @@ This class represents the pyramid, which is the main setting of the game. It con
 - `updateFrom(Pyramid other)`: Updates the current pyramid state from another pyramid instance.
 - `printRoomLayout()`: Prints the layout of the pyramid.
 
+---
+
+## 🚀 Team
+| Chellin Davide | Ferro Simone | Lupu Roberto | Perin Marco |
+| -------------- | ------------ | ----------- | ------ |
+| [Saffottiglia](https://github.com/Saffottiglia) | [acquanaturaleminerale](https://github.com/acquanaturaleminerale) | [RobertoLupuC](https://github.com/RobertoLupuC) | [MarvinTheMoodLifter](https://github.com/MarvinTheMoodLifter) |
 ---
