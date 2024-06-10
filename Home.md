@@ -38,7 +38,13 @@ Default config.json:
   "bucket_name": "your-unique-bucket-name"
 }
 ```
+| Field | Description |
+| ----- | ----------- |
+| `save_location` | Set `cloud` to save the game on a Google Cloud Bucket, otherwise `local` to have the savefiles on your machine. |
+| `project_id` | Your Google Cloud Bucket project ID. |
+| `bucket_name` | The name of your Google Cloud Bucket. |
 
+> If you want to save your files locally you do not need to set the `project_id` and `bucket_name` parameters, leave it as default and just set `save_location` to local.
 
 ### Environment
 
