@@ -1,3 +1,6 @@
+
+<img width="601" alt="titolo2" src="https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/assets/103639413/5b3fad36-1f3a-4dc1-9c17-f79f7c92b80f">
+
 # 🐫 Escape from Dahshur
 
 Escape from Dahshur is an exciting text-based adventure game written in Java.
@@ -179,6 +182,45 @@ This class represents the pyramid, which is the main setting of the game. It con
 - `printRoomLayout()`: Prints the layout of the pyramid.
 
 ---
+## ArtBook
+
+### Game Arts
+
+The game's graphics are technically limited as everything is shown on a terminal, but we chose to use this weakness to our advantage. We tried to create a series of simple but clear images that could help the understanding of the story and give an idea of the spatiality of the structures described without showing too many details in the drawings so as to leave room for the reader's imagination. The approach was similar to that of a game book, also in common with that of text adventures.
+
+#### Title
+<img width="361" alt="titolo" src="https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/assets/103639413/49486b81-d007-4989-a649-7ccc5d4d0c9a">
+
+In game the title is followed by a short description that defines the scene.
+
+#### Room
+<img width="357" alt="facciata" src="https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/assets/103639413/4b862903-c624-44f2-97ca-f2a29535bad9">
+
+In game example: "This room has a strange shape, the walls are tapered downwards, and each have a passage, the ceilings are very very high and decorated with painted geometric elements, in the center of the room there is a strange hole, surrounded by beautiful painted tiles of bright colors."
+
+#### Item
+##### book of the dead
+<img width="185" alt="book" src="https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/assets/103639413/4b60b5c3-aec7-4f00-9214-acf577eb81e0">
+
+In game example: "an ancient papyrus filled with magical formulas whose original, its purpose was to aid the deceased on their journey to the afterlife"
+
+##### khol
+<img width="86" alt="profumo" src="https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/assets/103639413/d740dd21-a868-4972-b484-458970924afc">
+
+In game example: "it kind of looks like a modern eyeliner, it's still used as eye makeup. The small wooden object is carvedin the shape of a diety an fully painted"
+
+### Story
+
+The game is set in Egypt, specifically in the necropolis of Dahshur located in the desert, on the western bank of the Nile, about forty kilometers from Giza.
+Starting from a real setting, the story then develops towards the supernatural. It takes inspiration from classic films of the genre such as "The Mummy" from 1999
+There are also some references to Italian and foreigner videogames and film pop culture, like the game "Fear and Hunger".
+
+The protagonist finds himself trapped inside a pyramid while exploring it. What initially seems like an accident that can be solved with a little elbow grease and exploration takes a disturbing twist by putting our hero to the test and confronting him with challenges and obstacles that he would not have imagined. He will have to face things beyond his comprehension and find a way to escape.
+
+The lack of an accurate description of the protagonist is preceded by a rich description of his surroundings, catapulting the player into the game environment and enhancing his experience.
+
+---
+
 
 ## 🚀 Team
 | Chellin Davide | Ferro Simone | Lupu Roberto | Perin Marco |
