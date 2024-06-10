@@ -29,6 +29,13 @@ If your health reaches zero or if an interaction kills you, you lose. Beware, **
 ### Saves
 There are two possible ways to save your progress: local and cloud.
 You can set your preference on the configuration file in the root folder of the project.
+```json
+{
+  "save_location": "local_or_cloud",
+  "project_id": "your-project-id",
+  "bucket_name": "your-unique-bucket-name"
+}
+```
 
 ### Environment
 
