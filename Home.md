@@ -40,7 +40,7 @@ Default config.json:
 ```
 | Field | Description |
 | ----- | ----------- |
-| `save_location` | Set `"cloud"` to save the game on a Google Cloud Bucket, otherwise `"local"` to have the savefiles on your machine. |
+| `save_location` | Set `"cloud"` to save the game on a Google Cloud Bucket, otherwise `"local"` to keep the savefiles on your machine. |
 | `project_id` | Your Google Cloud Bucket project ID. |
 | `bucket_name` | The name of your Google Cloud Bucket. |
 
