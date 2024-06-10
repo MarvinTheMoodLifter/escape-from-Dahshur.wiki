@@ -44,7 +44,7 @@ Default config.json:
 | `project_id` | Your Google Cloud Bucket project ID. |
 | `bucket_name` | The name of your Google Cloud Bucket. |
 
-> If you want to save your files locally you do not need to set the `project_id` and `bucket_name` parameters, leave it as default and just set `save_location` to local.
+> If you want to store your files locally you do not need to set the `project_id` and `bucket_name` parameters, leave it as default and just set `save_location` to local.
 
 ### Environment
 
