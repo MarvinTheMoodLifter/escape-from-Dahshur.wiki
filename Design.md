@@ -10,4 +10,4 @@
 ![System Sequence Diagram](https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/blob/main/plantuml/System%20Sequence%20Diagram.png)
 
 ## 🖋️ Internal Sequence Diagram
-![Internal Sequence Diagram](https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/blob/main/plantuml/Internal%20Sequence%20Diagram.png)
+![Internal Sequence Diagram](https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/blob/main/plantuml/internal-sequence-diagram.png)
