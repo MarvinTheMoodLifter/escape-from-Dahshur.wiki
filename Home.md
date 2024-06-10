@@ -26,6 +26,10 @@ If your health reaches zero or if an interaction kills you, you lose. Beware, **
 - There's a weight system: if the weight you're carrying is too high, you can't take any more items until you drop one.
 - When in combat, you can't do anything but fight. You must prepare yourself beforehand as you are unable to equip or use items during combat.
 
+### Saves
+There are two possible ways to save your progress: local and cloud.
+You can set your preference on the configuration file in the root folder of the project.
+
 ### Environment
 
 You should make sure your terminal is as large as possible as this game uses ASCII images that take up a large portion of the screen. Make sure your terminal can show UTF-8 characters.
