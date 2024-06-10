@@ -182,6 +182,17 @@ This class represents the pyramid, which is the main setting of the game. It con
 - `printRoomLayout()`: Prints the layout of the pyramid.
 
 ---
+## Story
+
+The game is set in Egypt, specifically in the necropolis of Dahshur located in the desert, on the western bank of the Nile, about forty kilometers from Giza.
+Starting from a real setting, the story then develops towards the supernatural. It takes inspiration from classic films of the genre such as "The Mummy" from 1999
+There are also some references to Italian and foreigner videogames and film pop culture, like the game "Fear and Hunger".
+
+The protagonist finds himself trapped inside a pyramid while exploring it. What initially seems like an accident that can be solved with a little elbow grease and exploration takes a disturbing twist by putting our hero to the test and confronting him with challenges and obstacles that he would not have imagined. He will have to face things beyond his comprehension and find a way to escape.
+
+The lack of an accurate description of the protagonist is preceded by a rich description of his surroundings, catapulting the player into the game environment and enhancing his experience.
+
+---
 ## ArtBook
 
 ### Game Arts
@@ -207,17 +218,7 @@ In game example: "an ancient papyrus filled with magical formulas whose original
 ##### khol
 <img width="86" alt="profumo" src="https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/assets/103639413/d740dd21-a868-4972-b484-458970924afc">
 
-In game example: "it kind of looks like a modern eyeliner, it's still used as eye makeup. The small wooden object is carvedin the shape of a diety an fully painted"
-
-### Story
-
-The game is set in Egypt, specifically in the necropolis of Dahshur located in the desert, on the western bank of the Nile, about forty kilometers from Giza.
-Starting from a real setting, the story then develops towards the supernatural. It takes inspiration from classic films of the genre such as "The Mummy" from 1999
-There are also some references to Italian and foreigner videogames and film pop culture, like the game "Fear and Hunger".
-
-The protagonist finds himself trapped inside a pyramid while exploring it. What initially seems like an accident that can be solved with a little elbow grease and exploration takes a disturbing twist by putting our hero to the test and confronting him with challenges and obstacles that he would not have imagined. He will have to face things beyond his comprehension and find a way to escape.
-
-The lack of an accurate description of the protagonist is preceded by a rich description of his surroundings, catapulting the player into the game environment and enhancing his experience.
+In game example: "it kind of looks like a modern eyeliner, it's still used as eye makeup. The small wooden object is carved in the shape of a deity and is fully painted"
 
 ---
 
