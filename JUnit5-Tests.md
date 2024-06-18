@@ -37,6 +37,17 @@ Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in es
 
 > [XML](https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/blob/main/tests/TEST-escape_from_dahshur.main.ItemTest.xml)
 
+## 📋 Landscape_Entity
+\-------------------------------------------------------------------------------
+
+Test set: escape_from_dahshur.main.Landscape_EntityTest
+
+\-------------------------------------------------------------------------------
+
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in escape_from_dahshur.main.Landscape_EntityTest
+
+> [XML](https://github.com/MarvinTheMoodLifter/escape-from-Dahshur/blob/main/tests/TEST-escape_from_dahshur.main.Landscape_EntityTest.xml)
+
 ## 📋 Main_Character
 \-------------------------------------------------------------------------------
 
